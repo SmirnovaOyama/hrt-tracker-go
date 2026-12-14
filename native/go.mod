@@ -1,9 +1,9 @@
-module github.com/SmirnovaOyama/Oyama-s-HRT-Tracker/go/native
+module github.com/SmirnovaOyama/hrt-tracker-go/native
 
 go 1.27.3
 
 require (
-	github.com/SmirnovaOyama/Oyama-s-HRT-Tracker/go v0.0.0
+	github.com/SmirnovaOyama/hrt-tracker-go v0.0.0
 	github.com/egoist/mygo v0.11.1
 )
 
@@ -15,4 +15,4 @@ require (
 	golang.org/x/text v0.43.0 // indirect
 )
 
-replace github.com/SmirnovaOyama/Oyama-s-HRT-Tracker/go => ../
+replace github.com/SmirnovaOyama/hrt-tracker-go => ../

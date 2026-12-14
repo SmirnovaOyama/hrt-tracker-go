@@ -16,7 +16,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/SmirnovaOyama/Oyama-s-HRT-Tracker/go/pk"
+	"github.com/SmirnovaOyama/hrt-tracker-go/pk"
 )
 
 type form struct {

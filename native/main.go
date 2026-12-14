@@ -10,7 +10,7 @@ import (
 	"log"
 	"math"
 
-	"github.com/SmirnovaOyama/Oyama-s-HRT-Tracker/go/pk"
+	"github.com/SmirnovaOyama/hrt-tracker-go/pk"
 	"github.com/egoist/mygo"
 	"github.com/egoist/mygo/ui"
 	"github.com/egoist/mygo/ui/chart"

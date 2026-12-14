@@ -1,3 +1,3 @@
-module github.com/SmirnovaOyama/Oyama-s-HRT-Tracker/go
+module github.com/SmirnovaOyama/hrt-tracker-go
 
 go 1.24

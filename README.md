@@ -1,7 +1,7 @@
-# Go rewrite trial
+# Oyama HRT Tracker in Go
 
-A first step toward rewriting the tracker in Go. Nothing here is used by the
-live site yet.
+A Go rewrite of [Oyama HRT Tracker](https://github.com/SmirnovaOyama/Oyama-s-HRT-Tracker)
+as a native app in MyGo. The website stays as it is.
 
 - `pk/`: the estradiol PK model (injection, oral, sublingual, gel, patch) from `src/domain`, ported
   to Go. `go test ./pk/` checks it against output of the TypeScript engine
@@ -11,7 +11,6 @@ live site yet.
   repeating dose, plain HTML and SVG with no JavaScript.
 
 ```
-cd go
 go test ./...
 go run ./cmd/hrtcurve -addr :8080
 ```
@@ -26,7 +25,7 @@ other submodels, calibration, storage, encryption, accounts and sharing.
 with no web page. It needs Go 1.27.3 or newer.
 
 ```
-cd go/native
+cd native
 go run .                               # opens the window
 go test .                              # runs the page without a window
 SCREENSHOT=shot.png go test -run Screenshot .
